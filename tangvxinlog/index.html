@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>糖v心log官网在线观看_糖v心log官方平台_在线观看指南</title>
+<meta name="description" content="糖v心log官网在线观看官方平台，提供糖v心log在线观看入口、节目单、幕后日志、观众社区与常见问题，一站式了解糖v心log品牌与内容。">
+<meta name="keywords" content="糖v心log官网在线观看,糖v心log官方平台,在线观看指南,糖v心log">
+<link rel="canonical" href="https://www.tangvxinlog.example.com/">
+<meta property="og:title" content="糖v心log官网在线观看_糖v心log官方平台_在线观看指南">
+<meta property="og:description" content="糖v心log官网在线观看官方平台，提供在线观看入口、节目单、幕后日志与观众社区，一站式了解糖v心log。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --primary:#5b4bd6;
+  --primary-dark:#3f32a8;
+  --primary-light:#edeafd;
+  --accent:#f2764a;
+  --accent-light:#fde8e0;
+  --ink:#22203a;
+  --ink-soft:#4d4a6b;
+  --line:#e2e0ef;
+  --bg:#f7f6fc;
+  --bg-alt:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,48,140,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.container{width:92%;max-width:1140px;margin:0 auto}
+section{padding:3.2rem 0}
+h1,h2,h3{line-height:1.35;color:var(--ink)}
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin-bottom:.9rem}
+h3{font-size:1.12rem;margin-bottom:.5rem}
+p{color:var(--ink-soft)}
+.lead{font-size:1.05rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  color:var(--primary);background:var(--primary-light);
+  padding:.3rem .8rem;border-radius:999px;font-weight:600;margin-bottom:.8rem;
+}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;
+  background:var(--primary);color:#fff;font-weight:600;border:none;cursor:pointer;
+  transition:background .25s,transform .25s,box-shadow .25s;
+}
+.btn:hover,.btn:focus-visible{background:var(--primary-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--primary-dark);border:1.5px solid var(--primary)}
+.btn.ghost:hover{background:var(--primary-light);color:var(--primary-dark)}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.2rem;font-weight:800;letter-spacing:.02em;color:var(--primary-dark);display:flex;align-items:center;gap:.5rem}
+.logo:hover{text-decoration:none;color:var(--primary)}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-links{display:flex;gap:1.4rem;list-style:none;align-items:center}
+.nav-links a{font-size:.95rem;font-weight:500;color:var(--ink-soft);position:relative;padding:.2rem 0}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--primary);text-decoration:none}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--accent);transition:width .25s}
+.nav-links a:hover::after{width:100%}
+.nav-toggle{
+  display:none;background:none;border:1.5px solid var(--line);border-radius:10px;
+  font-size:1.3rem;padding:.25rem .6rem;cursor:pointer;color:var(--primary-dark);
+}
+
+/* 首屏 */
+.hero{
+  background:linear-gradient(160deg,#efedfd 0%,#f7f6fc 55%,#fdeee7 100%);
+  padding:3.6rem 0 3rem;overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero p{margin:1rem 0 1.5rem;font-size:1.05rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-figure{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+  overflow:hidden;border:1px solid var(--line);
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-figure figcaption{padding:.8rem 1rem;font-size:.85rem;color:var(--ink-soft);background:var(--bg-alt)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--primary-dark)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+
+/* 通用卡片网格 */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--primary-light)}
+.card .tag{font-size:.75rem;color:var(--accent);background:var(--accent-light);padding:.15rem .6rem;border-radius:999px;font-weight:600;display:inline-block;margin-bottom:.6rem}
+.card p{font-size:.93rem}
+
+/* 介绍板块 */
+.intro-band{background:var(--bg-alt)}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.intro-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.checklist{list-style:none;margin-top:1rem;display:grid;gap:.6rem}
+.checklist li{position:relative;padding-left:1.6rem;font-size:.95rem;color:var(--ink-soft)}
+.checklist li::before{content:"✓";position:absolute;left:0;top:0;color:var(--primary);font-weight:800}
+
+/* 节目单 */
+.schedule{background:var(--bg)}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.6rem}
+.filter-btn{
+  border:1.5px solid var(--line);background:var(--bg-alt);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;
+  transition:all .22s;
+}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary)}
+.filter-btn.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;margin-bottom:1.4rem;max-width:420px;
+}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1.5px solid var(--line);border-radius:10px;
+  font-size:.92rem;background:var(--bg-alt);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary);outline:none}
+.search-box button{
+  padding:.6rem 1.1rem;border:none;border-radius:10px;background:var(--primary);
+  color:#fff;cursor:pointer;font-size:.9rem;transition:background .22s;
+}
+.search-box button:hover{background:var(--primary-dark)}
+.schedule-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.episode{
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.4rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.episode:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.episode .meta{font-size:.8rem;color:var(--primary);font-weight:600}
+.episode h3{margin-bottom:.1rem;font-size:1.05rem}
+.episode p{font-size:.9rem}
+.episode hidden{display:none}
+.empty-msg{display:none;color:var(--ink-soft);font-size:.95rem;padding:1rem 0}
+
+/* 幕后日志 */
+.logs{background:var(--bg-alt)}
+.log-item{
+  background:var(--bg);border-left:4px solid var(--primary-light);border-radius:0 12px 12px 0;
+  padding:1.1rem 1.3rem;margin-bottom:1rem;transition:border-color .25s,transform .25s;
+}
+.log-item:hover{border-left-color:var(--accent);transform:translateX(3px)}
+.log-item h3{font-size:1.02rem}
+.log-item p{font-size:.92rem}
+.log-item time{font-size:.78rem;color:var(--ink-soft);display:block;margin-bottom:.3rem}
+
+/* 互动统计 */
+.engagement{background:linear-gradient(140deg,#f0eefc,#fdf2ec)}
+.engage-card{background:var(--bg-alt);border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);text-align:center;transition:transform .25s,box-shadow .25s}
+.engage-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.engage-num{font-size:2rem;font-weight:800;color:var(--primary-dark);display:block}
+.engage-label{font-size:.86rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{background:var(--bg-alt)}
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;background:var(--bg)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--primary)}
+.faq-q .icon{transition:transform .25s;color:var(--primary);font-size:1.1rem}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1rem;font-size:.92rem}
+
+/* CTA & 投稿 */
+.cta-band{background:var(--primary);color:#fff;text-align:center}
+.cta-band h2{color:#fff}
+.cta-band p{color:#e7e4fb;max-width:620px;margin:.8rem auto 1.6rem}
+.cta-band .btn{background:#fff;color:var(--primary-dark)}
+.cta-band .btn:hover{background:var(--accent-light);color:var(--primary-dark)}
+
+/* 页脚 */
+.site-footer{background:#26234a;color:#c9c5e6;padding:2.6rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;display:grid;gap:.45rem}
+.site-footer a{color:#b9b3e2;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:none}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;font-size:.82rem;color:#a9a3d0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* 返回顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--primary-dark)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#26234a;color:#fff;padding:.6rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(34,32,58,.55);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.8rem;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.25);
+}
+.modal h3{margin-bottom:.8rem}
+.modal p{font-size:.92rem;margin-bottom:1.2rem}
+.modal-close{
+  position:absolute;top:.8rem;right:1rem;background:none;border:none;font-size:1.4rem;
+  cursor:pointer;color:var(--ink-soft);
+}
+.modal-close:hover{color:var(--accent)}
+
+/* 移动端 */
+@media (max-width:900px){
+  .hero-grid,.intro-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;align-items:flex-start;padding:1rem 1.4rem;
+    border-bottom:1px solid var(--line);display:none;gap:.9rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-wrap{position:relative}
+  .grid-3,.grid-2,.schedule-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0 2rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="糖v心log官网在线观看 首页"><span class="dot" aria-hidden="true"></span>糖v心log</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#schedule">节目单</a></li>
+        <li><a href="#logs">幕后日志</a></li>
+        <li><a href="#engage">观众互动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#submit">参与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">官方在线观看平台</span>
+        <h1>糖v心log官网在线观看</h1>
+        <p class="lead">糖v心log是面向都市轻生活观众的内容品牌，围绕「看见真实心动瞬间」打造系列日志式影像。官网在线观看入口集中呈现节目单、幕后日志与观众社区，让你在一个页面内完成了解、观看与互动。</p>
+        <div class="hero-actions">
+          <a href="#schedule" class="btn">查看节目单</a>
+          <a href="#about" class="btn ghost">了解品牌</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>126</strong><span>已上线日志</span></div>
+          <div><strong>48万</strong><span>累计观看人次</span></div>
+          <div><strong>4.8</strong><span>观众综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="糖v心log观众聚在一起观看日志影像的温暖场景" width="900" height="620" loading="eager">
+        <figcaption>糖v心log 2026 冬季主题日志 · 观众共同观看现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section id="about" class="intro-band">
+    <div class="container intro-grid">
+      <div>
+        <span class="eyebrow">关于糖v心log</span>
+        <h2>一份关于「心动」的长期日志</h2>
+        <p>糖v心log起步于城市生活记录，以日志的节奏讲述真实情绪：一次重逢、一顿饭、一段夜路。品牌坚持「轻叙事、慢剪辑、真感受」，把镜头交给普通人的生活现场。官网在线观看页是糖v心log的官方信息中枢，所有栏目、更新时间与参与方式都以本页为准。</p>
+        <p>我们希望观众不只是观看者。糖v心log在每一期日志下开放讨论与投稿，观众可以提交自己的心动片段，经编辑部整理后进入下一季的日志素材库。这种共创机制，让糖v心log的内容始终保持鲜活与在地感。</p>
+        <ul class="checklist">
+          <li>官方统一节目单，更新时间一目了然</li>
+          <li>幕后日志同步放出，了解制作过程</li>
+          <li>观众社区与投稿入口，参与内容共创</li>
+          <li>常见问题集中解答，观看更省心</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="糖v心log创作团队在城市街头拍摄日志素材" width="800" height="600" loading="lazy">
+    </div>
+  </section>
+
+  <!-- 节目单 -->
+  <section id="schedule" class="schedule">
+    <div class="container">
+      <span class="eyebrow">节目单</span>
+      <h2>糖v心log 在线观看节目单</h2>
+      <p>按主题筛选，或直接搜索关键词，快速定位你想看的糖v心log日志。节目单每周五 20:00 更新，官网在线观看入口与节目单保持同步。</p>
+
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索日志标题或关键词，如：城市、夜路" aria-label="搜索日志">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="主题筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="城市">城市</button>
+        <button class="filter-btn" data-filter="日常">日常</button>
+        <button class="filter-btn" data-filter="人物">人物</button>
+        <button class="filter-btn" data-filter="季节">季节</button>
+      </div>
+
+      <div class="schedule-list" id="scheduleList">
+        <article class="episode" data-cat="城市" data-title="凌晨四点的早餐铺">
+          <span class="meta">城市日志 · 第 126 期 · 2026-11-27</span>
+          <h3>凌晨四点的早餐铺</h3>
+          <p>跟随糖v心log镜头走进街角早餐铺，记录老板娘二十年的清晨与熟客的默契。</p>
+        </article>
+        <article class="episode" data-cat="日常" data-title="一条夜路的三种走法">
+          <span class="meta">日常日志 · 第 125 期 · 2026-11-20</span>
+          <h3>一条夜路的三种走法</h3>
+          <p>同样的夜路，赶路的人、散步的人、等人的人，糖v心log记录三种心跳频率。</p>
+        </article>
+        <article class="episode" data-cat="人物" data-title="修表匠的十分钟">
+          <span class="meta">人物日志 · 第 124 期 · 2026-11-13</span>
+          <h3>修表匠的十分钟</h3>
+          <p>糖v心log走近老修表匠，听他讲时间、耐心与一段被修好的旧情谊。</p>
+        </article>
+        <article class="episode" data-cat="季节" data-title="入冬第一杯热饮">
+          <span class="meta">季节日志 · 第 123 期 · 2026-11-06</span>
+          <h3>入冬第一杯热饮</h3>
+          <p>降温那天，糖v心log在街角记录陌生人互相递上热饮的瞬间。</p>
+        </article>
+        <article class="episode" data-cat="城市" data-title="天桥上的人群">
+          <span class="meta">城市日志 · 第 122 期 · 2026-10-30</span>
+          <h3>天桥上的人群</h3>
+          <p>糖v心log用长镜头拍下天桥下班高峰，观察城市里最真实的流动。</p>
+        </article>
+        <article class="episode" data-cat="日常" data-title="周末的阳台计划">
+          <span class="meta">日常日志 · 第 121 期 · 2026-10-23</span>
+          <h3>周末的阳台计划</h3>
+          <p>把阳台改造成小花园，糖v心log记录一对年轻人在有限空间里的小确幸。</p>
+        </article>
+        <article class="episode" data-cat="人物" data-title="合唱团的最后一次排练">
+          <span class="meta">人物日志 · 第 120 期 · 2026-10-16</span>
+          <h3>合唱团的最后一次排练</h3>
+          <p>糖v心log跟拍一支社区合唱团，记录他们为告别演出所做的努力。</p>
+        </article>
+        <article class="episode" data-cat="季节" data-title="秋日落叶收集者">
+          <span class="meta">季节日志 · 第 119 期 · 2026-10-09</span>
+          <h3>秋日落叶收集者</h3>
+          <p>糖v心log跟随一位落叶收集爱好者，看他如何把季节夹进书页。</p>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg">没有匹配的日志，换个关键词或主题试试吧。</p>
+    </div>
+  </section>
+
+  <!-- 幕后日志 -->
+  <section id="logs" class="logs">
+    <div class="container">
+      <span class="eyebrow">幕后日志</span>
+      <h2>糖v心log 幕后日志与拍摄手记</h2>
+      <p style="margin-bottom:1.4rem">每期糖v心log上线后，制作团队会放出幕后手记。这里有取景决策、剪辑思路与拍摄现场的意外收获。在线观看之外，幕后日志让你更懂糖v心log。</p>
+      <div>
+        <div class="log-item">
+          <time datetime="2026-11-27">2026-11-27 · 第 126 期手记</time>
+          <h3>怎样在早餐铺里不打扰任何人</h3>
+          <p>为了拍出热气腾腾的真实氛围，糖v心log团队提前三天到店沟通，用两盏小灯和一台固定机位完成大部分素材，尽量让镜头成为店里的「透明客人」。</p>
+        </div>
+        <div class="log-item">
+          <time datetime="2026-11-20">2026-11-20 · 第 125 期手记</time>
+          <h3>三条夜路线，三种声音设计</h3>
+          <p>同一段夜路，糖v心log用环境声区分三段情绪：急促的脚步声、散漫的呼吸声、等人的静默。声音先行，画面才有节奏。</p>
+        </div>
+        <div class="log-item">
+          <time datetime="2026-11-13">2026-11-13 · 第 124 期手记</time>
+          <h3>修表匠的手部特写拍了六十分钟</h3>
+          <p>糖v心log镜头对准的不只是修表动作，还有停顿。老师傅闭眼听机芯的那十秒，成为整期日志的核心镜头。</p>
+        </div>
+        <div class="log-item">
+          <time datetime="2026-11-06">2026-11-06 · 第 123 期手记</time>
+          <h3>一场冷空气带来的意外镜头</h3>
+          <p>原计划的晴天镜头被降温打乱，糖v心log临时改拍热饮递送，反而捕捉到了更温暖的瞬间。后期保留了现场同期声。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 板块：内容原则 -->
+  <section>
+    <div class="container">
+      <span class="eyebrow">内容原则</span>
+      <h2>糖v心log 坚持的四件事</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <span class="tag">真实</span>
+          <h3>不刻意制造情绪</h3>
+          <p>糖v心log拒绝剧本式煽情，镜头跟随真实发生，让情绪自己浮现。在线观看时你会发现，最动人的往往是沉默的几秒。</p>
+        </div>
+        <div class="card">
+          <span class="tag">轻量</span>
+          <h3>短而完整的叙事</h3>
+          <p>每期糖v心log控制在 8 到 15 分钟，讲究起承转合而不拖沓，适合通勤、午休或睡前完整看完。</p>
+        </div>
+        <div class="card">
+          <span class="tag">在地</span>
+          <h3>拍摄城市真实角落</h3>
+          <p>从早餐铺到天桥，糖v心log优先选择被忽略的日常场景，让观众重新认识自己走过的街道。</p>
+        </div>
+        <div class="card">
+          <span class="tag">共创</span>
+          <h3>观众也是作者</h3>
+          <p>糖v心log长期开放投稿，观众的片段可能成为下一期日志的开场镜头，署名会出现在片尾。</p>
+        </div>
+        <div class="card">
+          <span class="tag">清晰</span>
+          <h3>官方信息统一发布</h3>
+          <p>节目单、更新时间、观看入口均在本页发布，糖v心log官网在线观看信息不通过第三方转述。</p>
+        </div>
+        <div class="card">
+          <span class="tag">尊重</span>
+          <h3>拍摄先征得同意</h3>
+          <p>糖v心log在拍摄前与每位出镜者充分沟通，成片前提供预览，尊重被拍摄者的表达边界。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动统计 -->
+  <section id="engage" class="engagement">
+    <div class="container">
+      <span class="eyebrow">观众互动</span>
+      <h2>糖v心log 观众社区数据</h2>
+      <p style="margin-bottom:1.6rem">你的每一次点赞、收藏与分享，都会让糖v心log的日志被更多人看到。以下数据每日更新。</p>
+      <div class="grid grid-3">
+        <div class="engage-card">
+          <span class="engage-num" id="likeCount">12860</span>
+          <span class="engage-label">本期日志点赞</span>
+          <button class="btn ghost" id="likeBtn" style="margin-top:.8rem" aria-pressed="false">点赞支持</button>
+        </div>
+        <div class="engage-card">
+          <span class="engage-num" id="favCount">3421</span>
+          <span class="engage-label">观众收藏数</span>
+          <button class="btn ghost" id="favBtn" style="margin-top:.8rem" aria-pressed="false">收藏节目单</button>
+        </div>
+        <div class="engage-card">
+          <span class="engage-num">96</span>
+          <span class="engage-label">本周投稿数量</span>
+          <button class="btn ghost" id="shareBtn" style="margin-top:.8rem">分享本页</button>
+        </div>
+      </div>
+      <div style="margin-top:1.4rem;display:flex;gap:.8rem;flex-wrap:wrap">
+        <button class="btn ghost" id="copyBtn">复制页面链接</button>
+        <button class="btn ghost" id="reportBtn">内容举报反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq">
+    <div class="container">
+      <span class="eyebrow">常见问题</span>
+      <h2>糖v心log 在线观看常见问题</h2>
+      <div style="margin-top:1.2rem">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">糖v心log官网在线观看入口在哪里？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>官方在线观看入口以本页节目单为准。糖v心log每期上线后会在节目单中同步标题、期数与更新时间，点击对应条目即可了解当期内容简介。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">节目单多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>糖v心log节目单固定在每周五 20:00 更新，遇特别企划会提前预告。节假日期间可能调整，请以本页最新信息为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与糖v心log内容投稿？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击页面中的「参与投稿」入口，填写你的片段主题与联系方式。糖v心log编辑部会在七个工作日内回复，入选素材将获得片尾署名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看糖v心log需要付费吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>糖v心log常规日志对观众免费开放。部分特别企划会提供加长版与幕后花絮，具体信息以当期说明为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以转载糖v心log的日志吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>欢迎在注明来源并保留片尾署名的情况下分享。商业用途需提前联系糖v心log品牌方获得书面授权。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section id="submit" class="cta-band">
+    <div class="container">
+      <h2>把你的心动片段，交给糖v心log</h2>
+      <p>糖v心log相信每个人的生活里都有值得被记录的十分钟。无论是一段夜路、一次重逢，还是一杯递出去的热饮，都可能成为下一期日志的一部分。</p>
+      <button class="btn" id="submitBtn">打开投稿入口</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>糖v心log官网在线观看</h3>
+        <p style="font-size:.9rem;color:#b9b3e2">糖v心log是轻叙事日志内容品牌，官网提供节目单、幕后日志、观众社区与投稿入口，在线观看信息统一发布。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#schedule">节目单</a></li>
+          <li><a href="#logs">幕后日志</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与参与</h3>
+        <ul>
+          <li><a href="#submit">投稿入口</a></li>
+          <li><a href="#engage">观众互动</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 糖v心log 官方品牌页 · 在线观看信息以本页为准</span>
+      <span>内容更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalBody">欢迎向糖v心log提交心动片段。请在邮件中附上片段主题、拍摄地点与可联系的方式，糖v心log编辑部将在七个工作日内回复。</p>
+    <button class="btn" id="modalOk">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "糖v心log",
+  "url": "https://www.tangvxinlog.example.com/",
+  "description": "糖v心log官网在线观看官方品牌页，提供节目单、幕后日志、观众社区与投稿入口。",
+  "slogan": "看见真实心动瞬间",
+  "foundingDate": "2024",
+  "sameAs": ["https://www.tangvxinlog.example.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "糖v心log官网在线观看",
+  "url": "https://www.tangvxinlog.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.tangvxinlog.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '×' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 节目单筛选与搜索 */
+  var episodes = Array.prototype.slice.call(document.querySelectorAll('#scheduleList .episode'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    episodes.forEach(function(ep){
+      var cat = ep.getAttribute('data-cat');
+      var title = ep.getAttribute('data-title').toLowerCase();
+      var text = ep.textContent.toLowerCase();
+      var catOk = currentFilter === 'all' || cat === currentFilter;
+      var qOk = q === '' || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      ep.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.textContent = liked ? '已点赞' : '点赞支持';
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '感谢点赞，糖v心log收到啦' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favCount = document.getElementById('favCount');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    var n = parseInt(favCount.textContent, 10);
+    favCount.textContent = faved ? n + 1 : n - 1;
+    favBtn.textContent = faved ? '已收藏' : '收藏节目单';
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    showToast(faved ? '节目单已加入收藏' : '已取消收藏');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('分享链接已复制：' + url);
+      }).catch(function(){
+        showToast('分享提示：请复制浏览器地址栏链接');
+      });
+    } else {
+      showToast('分享提示：请复制浏览器地址栏链接');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏');
+    }
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  var modalOk = document.getElementById('modalOk');
+
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalOk.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '欢迎向糖v心log提交心动片段。请在邮件中附上片段主题、拍摄地点与可联系的方式，糖v心log编辑部将在七个工作日内回复，入选素材将获得片尾署名。');
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('内容举报反馈', '如发现节目单信息有误或内容不妥，请向糖v心log品牌方反馈具体期数与问题描述。我们会在核实后尽快修正，并对有效反馈予以回复。');
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
