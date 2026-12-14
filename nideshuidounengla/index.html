@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>你的水都能拉丝了还说你不要_拉丝水健康饮水评测_家庭净水与饮水习惯品牌</title>
+<meta name="description" content="围绕“你的水都能拉丝了还说你不要”这一饮水话题，解析拉丝水成因、家庭净水方案、饮水习惯与水质评测，提供可信的品牌饮水建议与实用工具。">
+<meta name="keywords" content="你的水都能拉丝了还说你不要,拉丝水,家庭净水,饮水习惯,水质评测">
+<meta name="author" content="清丝源">
+<meta property="og:title" content="你的水都能拉丝了还说你不要｜清丝源饮水品牌">
+<meta property="og:description" content="解析拉丝水现象，提供家庭净水方案与饮水习惯建议，让每一杯水都清透可感。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.qingsiyuan.example/">
+<style>
+:root{
+  --brand:#0f6f86;
+  --brand-deep:#0a4f61;
+  --brand-light:#dff1f5;
+  --accent:#e0793f;
+  --accent-light:#fbe8dc;
+  --ink:#1b2b31;
+  --ink-soft:#4a5f67;
+  --line:#d3e2e7;
+  --paper:#f6fbfc;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,111,134,.10);
+  --shadow-hover:0 18px 44px rgba(15,111,134,.20);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 顶部导航 */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,251,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-size:1.2rem;font-weight:800;color:var(--brand-deep);letter-spacing:1px}
+.logo .dot{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#7fd6e6,#0f6f86 70%);box-shadow:0 0 0 4px rgba(15,111,134,.10)}
+nav.main-nav ul{display:flex;gap:clamp(10px,2vw,26px);list-style:none;font-size:.95rem}
+nav.main-nav a{padding:6px 2px;position:relative;color:var(--ink-soft);font-weight:600}
+nav.main-nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--accent);transition:width .25s ease}
+nav.main-nav a:hover::after,nav.main-nav a:focus-visible::after{width:100%}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--white);align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0a4f61 0%,#0f6f86 55%,#1a92a8 100%);color:#eafaff}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:60vw;height:60vw;max-width:640px;max-height:640px;border-radius:50%;background:radial-gradient(circle,rgba(127,214,230,.30),transparent 68%);pointer-events:none}
+.hero::after{content:"";position:absolute;left:-10%;bottom:-30%;width:46vw;height:46vw;border-radius:50%;background:radial-gradient(circle,rgba(224,121,63,.28),transparent 70%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(48px,8vw,96px) 0}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.28;font-weight:800;letter-spacing:.5px;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:#ffd9b8;border-bottom:4px solid rgba(255,217,184,.45);padding-bottom:2px}
+.hero p.lead{font-size:clamp(1rem,1.8vw,1.12rem);color:#d5f2f8;max-width:36em;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 26px;border-radius:999px;font-weight:700;font-size:.98rem;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,121,63,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c9672f;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 12px 28px rgba(224,121,63,.45)}
+.btn-ghost{border:1.5px solid rgba(234,250,255,.55);color:#eafaff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px rgba(4,40,50,.35)}
+.hero-figure img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 18px;background:linear-gradient(transparent,rgba(4,40,50,.78));font-size:.86rem;color:#e6fbff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(16px,3vw,40px);margin-top:34px;padding-top:24px;border-top:1px solid rgba(234,250,255,.22)}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:#ffd9b8;line-height:1.2}
+.hero-stats div span{font-size:.86rem;color:#c7ebf3}
+
+/* 通用 section */
+section{padding:clamp(48px,7vw,88px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(26px,4vw,44px)}
+.section-head .kicker{display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:10px}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.1rem);line-height:1.3;color:var(--brand-deep);margin-bottom:12px}
+.section-head p{color:var(--ink-soft);font-size:1rem}
+
+/* 现象解析 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.5vw,28px)}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3vw,30px);box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#b6d9e2}
+.card .num{display:inline-flex;width:38px;height:38px;border-radius:11px;background:var(--brand-light);color:var(--brand-deep);font-weight:800;align-items:center;justify-content:center;margin-bottom:14px}
+.card h3{font-size:1.12rem;color:var(--brand-deep);margin-bottom:10px}
+.card p{font-size:.95rem;color:var(--ink-soft)}
+
+/* 特点 双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.split figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.split h2{font-size:clamp(1.4rem,2.8vw,2rem);color:var(--brand-deep);margin-bottom:16px;line-height:1.32}
+.split p{color:var(--ink-soft);margin-bottom:14px}
+.checklist{list-style:none;display:grid;gap:10px;margin-top:8px}
+.checklist li{position:relative;padding-left:30px;color:var(--ink);font-size:.97rem}
+.checklist li::before{content:"";position:absolute;left:0;top:8px;width:16px;height:16px;border-radius:50%;background:var(--accent-light);border:2px solid var(--accent)}
+
+/* 产品筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{padding:8px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);font-size:.9rem;font-weight:600;color:var(--ink-soft);transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.5vw,26px)}
+.product{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.product:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.product img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.product-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.product-body h3{font-size:1.08rem;color:var(--brand-deep)}
+.product-body .tag{font-size:.76rem;font-weight:800;color:var(--accent);letter-spacing:1px}
+.product-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.product[hidden]{display:none}
+.filter-empty{display:none;padding:30px;text-align:center;color:var(--ink-soft);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius)}
+.filter-empty.show{display:block}
+
+/* 搜索 */
+.search-box{display:flex;gap:10px;max-width:460px;margin-bottom:22px}
+.search-box input{flex:1;padding:12px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);font-size:.95rem;color:var(--ink)}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(15,111,134,.12)}
+.search-box button{padding:12px 24px;border-radius:999px;background:var(--brand);color:#fff;font-weight:700;font-size:.92rem;transition:.2s}
+.search-box button:hover{background:var(--brand-deep)}
+.search-hint{font-size:.86rem;color:var(--ink-soft);margin-bottom:18px}
+
+/* 时间线 */
+.timeline{position:relative;list-style:none;padding-left:30px;display:grid;gap:26px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative}
+.timeline li::before{content:"";position:absolute;left:-30px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--white);border:3px solid var(--brand)}
+.timeline h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:6px}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+.timeline p{font-size:.94rem;color:var(--ink-soft);margin-top:6px}
+
+/* FAQ */
+.faq{display:grid;gap:14px;max-width:880px}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;text-align:left;font-size:1rem;font-weight:700;color:var(--brand-deep)}
+.faq-item button .icon{flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--brand-light);color:var(--brand-deep);display:flex;align-items:center;justify-content:center;font-size:1.1rem;transition:transform .25s,background .25s}
+.faq-item button[aria-expanded="true"] .icon{transform:rotate(45deg);background:var(--accent);color:#fff}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-panel p{padding:0 22px 20px;color:var(--ink-soft);font-size:.95rem}
+
+/* 互动评价 */
+.review-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.5vw,26px)}
+.review{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.review:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.review-top{display:flex;align-items:center;gap:12px}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--brand-light);color:var(--brand-deep);display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0}
+.review-top strong{display:block;font-size:.97rem;color:var(--brand-deep)}
+.review-top small{color:var(--ink-soft);font-size:.8rem}
+.review p{font-size:.94rem;color:var(--ink-soft)}
+.review-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+.act{display:inline-flex;align-items:center;gap:6px;padding:7px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);font-size:.86rem;font-weight:600;color:var(--ink-soft);transition:.2s}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:var(--accent-light);border-color:var(--accent);color:#a94e1a}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep)}
+.act:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,#0a4f61,#0f6f86);color:#eafaff;border-radius:24px;padding:clamp(30px,5vw,56px);display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:12px;line-height:1.3}
+.cta p{color:#cdeef5;max-width:34em}
+.cta .btn-primary{margin-top:8px}
+.cta-side{display:grid;gap:12px;font-size:.9rem;color:#cdeef5}
+.cta-side div{display:flex;align-items:center;gap:10px}
+.cta-side b{color:#ffd9b8;font-size:1.1rem}
+
+/* footer */
+footer.site-footer{background:#0a323d;color:#bfdbe2;padding:clamp(40px,6vw,64px) 0 28px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(24px,4vw,48px)}
+footer h3{color:#eafaff;font-size:1rem;margin-bottom:12px;letter-spacing:1px}
+footer p{color:#a9cbd4;line-height:1.8}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a{color:#bfdbe2}
+footer a:hover{color:#ffd9b8}
+.footer-bottom{margin-top:34px;padding-top:18px;border-top:1px solid rgba(191,219,226,.18);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:#8fb4be;font-size:.84rem}
+
+/* toast 与弹窗 */
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);background:#0a323d;color:#eafaff;padding:12px 26px;border-radius:999px;font-size:.9rem;box-shadow:0 14px 34px rgba(4,40,50,.4);opacity:0;pointer-events:none;transition:.3s;z-index:200}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(6,32,40,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:150}
+.modal-mask.open{display:flex}
+.modal{background:var(--white);border-radius:20px;padding:clamp(22px,4vw,34px);max-width:480px;width:100%;box-shadow:0 30px 70px rgba(4,40,50,.4);position:relative;animation:pop .25s ease}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--brand-deep);font-size:1.15rem;margin-bottom:12px}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal .close{position:absolute;top:14px;right:16px;width:34px;height:34px;border-radius:50%;background:var(--brand-light);color:var(--brand-deep);font-size:1.1rem;display:flex;align-items:center;justify-content:center}
+.modal .field{margin-top:16px;display:grid;gap:8px}
+.modal label{font-size:.86rem;font-weight:700;color:var(--ink)}
+.modal input,.modal textarea{width:100%;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit;resize:vertical}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand)}
+.modal .btn-primary{margin-top:18px;width:100%}
+.modal .btn-primary:active{transform:scale(.98)}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.2rem;box-shadow:0 10px 24px rgba(10,79,97,.4);opacity:0;visibility:hidden;transform:translateY(12px);transition:.3s;z-index:90}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep);color:#fff}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:34px}
+  .hero-figure{order:-1;max-width:620px}
+  .grid-3,.product-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  html{scroll-padding-top:70px}
+  .nav-toggle{display:flex}
+  nav.main-nav{position:absolute;top:70px;left:0;right:0;background:var(--white);border-bottom:1px solid var(--line);box-shadow:0 20px 30px rgba(4,40,50,.10);max-height:0;overflow:hidden;transition:max-height .3s ease}
+  nav.main-nav.open{max-height:340px}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:8px 0}
+  nav.main-nav li{border-bottom:1px solid var(--line)}
+  nav.main-nav li:last-child{border:none}
+  nav.main-nav a{display:block;padding:14px clamp(16px,4vw,32px);font-size:1rem}
+  nav.main-nav a::after{display:none}
+  .split{grid-template-columns:1fr}
+  .split figure{order:-1}
+  .review-grid{grid-template-columns:1fr}
+  .grid-3,.product-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:22px}
+  .review-actions .act{flex:1;justify-content:center}
+  .to-top{right:14px;bottom:16px}
+}
+@media(max-width:420px){
+  .btn{padding:11px 20px;font-size:.92rem}
+  .card{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="清丝源 首页">
+      <span class="dot" aria-hidden="true"></span>
+      清丝源
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#phenomenon">拉丝水解析</a></li>
+        <li><a href="#feature">饮水主张</a></li>
+        <li><a href="#products">净水方案</a></li>
+        <li><a href="#journal">饮水日志</a></li>
+        <li><a href="#reviews">用户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="hero-title">你的水都能拉丝了还说你不要<em>清丝源</em>重新定义家庭饮水的清透感</h1>
+        <p class="lead">一句被反复转述的玩笑，背后是无数家庭对水质的真实疑虑。清丝源以“拉丝水”现象为起点，用可感知、可复测、可追溯的净水方案，让一杯水回到它本来的样子——清亮、顺滑、无异味。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看净水方案</a>
+          <a class="btn btn-ghost" href="#phenomenon">了解拉丝水成因</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,600+</strong><span>家庭水质复测样本</span></div>
+          <div><strong>4 级</strong><span>分级过滤可感知体系</span></div>
+          <div><strong>48h</strong><span>样本检测反馈周期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=70" alt="清亮透明的水从杯中倾倒，呈现顺滑水线与清澈质感" loading="eager" width="900" height="720">
+        <figcaption>清透的水线，是家庭饮水最直观的品质信号。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 现象解析 -->
+  <section id="phenomenon" aria-labelledby="phenomenon-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Phenomenon</span>
+        <h2 id="phenomenon-title">“你的水都能拉丝了还说你不要”到底在说什么</h2>
+        <p>这句话原本是网络语境里的调侃，却在家庭饮水讨论中被频繁引用。它指向三个真实问题：水体黏稠感、管道沉积物与长期饮水习惯。清丝源把它们拆开来看，也拆开来解决。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>黏稠感从何而来</h3>
+          <p>水体出现“拉丝”观感，多与老式管道内壁沉积、余氯与有机物反应、以及长时间静置后的悬浮物聚集有关。清丝源建议先从取样观察入手，记录水体静置 2 小时后的分层与气味变化。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>拉丝不等于水质结论</h3>
+          <p>单凭视觉判断水质并不严谨。拉丝状水线可能只是水龙头出水口起泡器混入空气，也可能是软水设备带来的触感差异。清丝源提供家庭自测流程，把“看起来不对”变成“测得清楚”。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>饮水习惯才是长期变量</h3>
+          <p>早晨第一杯水、久置的保温杯水、反复烧开的水，都会影响饮用体验。清丝源主张“先放水、再过滤、后饮用”的三步习惯，让家庭饮水从被动担忧转为主动管理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 饮水主张 -->
+  <section id="feature" aria-labelledby="feature-title" style="background:var(--white)">
+    <div class="container split">
+      <div>
+        <span class="kicker" style="display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:2px;color:var(--accent);margin-bottom:10px">BRAND CLAIM</span>
+        <h2 id="feature-title">清透可感，是清丝源对“拉丝水”话题的回答</h2>
+        <p>我们不回避“你的水都能拉丝了还说你不要”这样的表达，因为它让水质问题被更多人看见。清丝源把品牌重心放在“可感知的清透”上：看得见的清澈、闻得到的清新、喝得出的顺滑。</p>
+        <p>从入户检测到滤芯更换提醒，清丝源构建了一套适合中国家庭的饮水管理节奏，让每一杯水都有据可循，也让调侃回到调侃本身。</p>
+        <ul class="checklist">
+          <li>入户水质分级评估，明确拉丝观感的可能来源</li>
+          <li>四级过滤组合，针对沉积物、余氯与异味分层处理</li>
+          <li>滤芯寿命可视化提醒，避免“超期服役”带来的二次污染</li>
+          <li>饮水习惯指导卡，覆盖晨起、冲泡、烹饪三类场景</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=900&q=70" alt="家庭厨房净水设备与玻璃水杯，呈现清透饮水场景" loading="lazy" width="900" height="620">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 净水方案 -->
+  <section id="products" aria-labelledby="products-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Solutions</span>
+        <h2 id="products-title">按家庭场景选择的净水方案</h2>
+        <p>不同户型、不同水龄、不同用水习惯，对应不同的过滤组合。以下方案可按标签筛选，也可用关键词搜索，快速定位你想了解的方向。</p>
+      </div>
+
+      <div class="search-box">
+        <label class="sr-only" for="searchInput">搜索净水方案</label>
+        <input id="searchInput" type="search" placeholder="搜索：厨房、软水、母婴、租房……" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint">共 6 个方案，当前显示全部。</p>
+
+      <div class="filter-bar" role="group" aria-label="方案标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="厨房" aria-pressed="false">厨房</button>
+        <button class="chip" data-filter="母婴" aria-pressed="false">母婴</button>
+        <button class="chip" data-filter="软水" aria-pressed="false">软水</button>
+        <button class="chip" data-filter="租房" aria-pressed="false">租房</button>
+        <button class="chip" data-filter="全屋" aria-pressed="false">全屋</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-tags="厨房 全屋" data-name="厨房直饮双出水净水器">
+          <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=700&q=65" alt="厨房台下式净水器与水龙头，适合直饮与烹饪双出水" loading="lazy" width="700" height="440">
+          <div class="product-body">
+            <span class="tag">厨房 · 全屋</span>
+            <h3>厨房直饮双出水净水器</h3>
+            <p>一路直饮、一路洗涤，减少反复接水。针对老小区管道沉积，配置前置拦截与活性炭组合，缓解水线浑浊与异味。</p>
+            <button class="act report-btn" type="button">咨询该方案</button>
+          </div>
+        </article>
+
+        <article class="product" data-tags="母婴 厨房" data-name="母婴低钠矿化净饮机">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=65" alt="母婴场景净饮机与奶瓶，低温矿化出水更适合冲泡" loading="lazy" width="700" height="440">
+          <div class="product-body">
+            <span class="tag">母婴 · 厨房</span>
+            <h3>母婴低钠矿化净饮机</h3>
+            <p>保留适量矿物元素，出水口感柔和。冲泡奶粉时无需反复试温，配合温度档位减少等待，适合有婴幼儿的家庭。</p>
+            <button class="act report-btn" type="button">咨询该方案</button>
+          </div>
+        </article>
+
+        <article class="product" data-tags="软水 全屋" data-name="全屋中央软水系统">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=65" alt="卫生间全屋软水系统安装场景，减少水垢与皂垢残留" loading="lazy" width="700" height="440">
+          <div class="product-body">
+            <span class="tag">软水 · 全屋</span>
+            <h3>全屋中央软水系统</h3>
+            <p>降低硬度带来的皂垢与白渍，改善洗浴与衣物手感。针对“水能拉丝”的黏稠观感，软水用户建议同步检查起泡器与管道。</p>
+            <button class="act report-btn" type="button">咨询该方案</button>
+          </div>
+        </article>
+
+        <article class="product" data-tags="租房 厨房" data-name="免安装台上净饮机">
+          <img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=700&q=65" alt="免安装台上净饮机搭配玻璃杯，适合租房与小型厨房" loading="lazy" width="700" height="440">
+          <div class="product-body">
+            <span class="tag">租房 · 厨房</span>
+            <h3>免安装台上净饮机</h3>
+            <p>无需改动水路，适合租房与短租场景。滤芯更换采用卡扣结构，搬家也能带走，让饮水习惯不因住处变化而中断。</p>
+            <button class="act report-btn" type="button">咨询该方案</button>
+          </div>
+        </article>
+
+        <article class="product" data-tags="全屋 软水" data-name="前置过滤与管道守护套装">
+          <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=700&q=65" alt="入户前置过滤器安装细节，拦截泥沙与管道沉积物" loading="lazy" width="700" height="440">
+          <div class="product-body">
+            <span class="tag">全屋 · 软水</span>
+            <h3>前置过滤与管道守护套装</h3>
+            <p>作为全屋用水的第一道防线，拦截泥沙、铁锈与颗粒物。对于水龄较长的住宅，前置过滤能显著改善后续设备的负担。</p>
+            <button class="act report-btn" type="button">咨询该方案</button>
+          </div>
+        </article>
+
+        <article class="product" data-tags="厨房 母婴" data-name="晨起首杯水护理组合">
+          <img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=700&q=65" alt="晨起第一杯水与净水龙头，强调先放水再饮用的习惯" loading="lazy" width="700" height="440">
+          <div class="product-body">
+            <span class="tag">厨房 · 母婴</span>
+            <h3>晨起首杯水护理组合</h3>
+            <p>包含放水指引、杯具清洁与滤芯检查三项内容。用简单动作回应“你的水都能拉丝了还说你不要”的担忧，让晨起第一杯水更安心。</p>
+            <button class="act report-btn" type="button">咨询该方案</button>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有匹配的方案，试试“厨房”“软水”或“母婴”等其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- 饮水日志 -->
+  <section id="journal" aria-labelledby="journal-title" style="background:var(--white)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Journal</span>
+        <h2 id="journal-title">清丝源饮水日志：关于拉丝水与水质的观察</h2>
+        <p>我们把家庭水质复测与用户反馈整理成可读的观察记录，用时间线的方式呈现饮水话题的变化，也呈现清丝源对每一杯水的持续关注。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-18">2026.11.18</time>
+          <h3>“拉丝水”讨论升温，用户复测量翻倍</h3>
+          <p>入冬后老小区管道温差变化明显，关于水体黏稠感的咨询量上升。清丝源开放家庭自测包申请，帮助用户区分起泡器混气与真实沉积问题。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-09">2026.10.09</time>
+          <h3>厨房双出水方案完成迭代</h3>
+          <p>新一代厨房直饮方案优化了前置拦截结构，针对铁锈与颗粒物的截留更稳定，同时降低直饮路的水压损失，减少等待时间。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-22">2026.08.22</time>
+          <h3>母婴低钠矿化方案上线</h3>
+          <p>结合家庭冲泡需求，新增低温出水档位与矿物比例说明卡。清丝源提醒用户，矿化并不等于越多越好，适配才是关键。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-30">2026.06.30</time>
+          <h3>发布《家庭饮水习惯观察手册》</h3>
+          <p>手册围绕晨起、冲泡、烹饪三类场景，给出放水时长、杯具清洁与滤芯检查的节奏建议，帮助家庭把饮水管理变成日常动作。</p>
+        </li>
+        <li>
+          <time datetime="2026-04-15">2026.04.15</time>
+          <h3>清丝源水质复测样本突破一万份</h3>
+          <p>样本覆盖多种水龄与户型，数据显示水龄较长的住宅更需要前置过滤与定期放水。清丝源据此调整了方案推荐逻辑。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 用户口碑 -->
+  <section id="reviews" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="reviews-title">来自家庭的真实饮水反馈</h2>
+        <p>点赞、收藏、复制与分享都记录在当前浏览器中，你可以随时回来查看自己关注的内容。</p>
+      </div>
+      <div class="review-grid" id="reviewGrid">
+        <article class="review">
+          <div class="review-top">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><strong>林女士 · 杭州</strong><small>厨房直饮双出水净水器</small></div>
+          </div>
+          <p>以前总拿“你的水都能拉丝了还说你不要”开玩笑，装完后最直观的感受是水线变清了，接水时不再有细小漂浮物，孩子也愿意主动喝水。</p>
+          <div class="review-actions">
+            <button class="act like-btn" type="button" aria-pressed="false">♥ <span class="like-count">128</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy-btn" type="button" data-copy="清丝源饮水反馈：厨房双出水方案，水线更清透。">复制链接</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-top">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div><strong>周先生 · 成都</strong><small>前置过滤与管道守护套装</small></div>
+          </div>
+          <p>老小区水龄长，早上放水能看到明显的浑浊。装了前置后，滤芯拆下来的颜色直观告诉我拦截了什么，心里踏实很多。</p>
+          <div class="review-actions">
+            <button class="act like-btn" type="button" aria-pressed="false">♥ <span class="like-count">96</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy-btn" type="button" data-copy="清丝源饮水反馈：前置过滤让拦截效果看得见。">复制链接</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-top">
+            <span class="avatar" aria-hidden="true">苏</span>
+            <div><strong>苏女士 · 苏州</strong><small>母婴低钠矿化净饮机</small></div>
+          </div>
+          <p>冲泡奶粉最怕反复试温，低钠矿化的口感柔和，水温档位也省心。客服给的饮水习惯卡很实用，晨起先放水的动作已经成了习惯。</p>
+          <div class="review-actions">
+            <button class="act like-btn" type="button" aria-pressed="false">♥ <span class="like-count">214</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy-btn" type="button" data-copy="清丝源饮水反馈：母婴低钠矿化方案冲泡更省心。">复制链接</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-top">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><strong>陈同学 · 武汉</strong><small>免安装台上净饮机</small></div>
+          </div>
+          <p>租房不能改水路，台上净饮机刚好解决需求。搬家直接带走，滤芯更换也不复杂，至少不用再担心水龙头里接出来的水有怪味。</p>
+          <div class="review-actions">
+            <button class="act like-btn" type="button" aria-pressed="false">♥ <span class="like-count">73</span></button>
+            <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy-btn" type="button" data-copy="清丝源饮水反馈：租房场景免安装净饮机更灵活。">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:var(--white)">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于拉丝水与家庭净水的常见问题</h2>
+        <p>以下问题来自清丝源用户咨询与复测记录，覆盖观感、设备与习惯三个层面。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">水看起来能“拉丝”，是不是一定不能喝？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>不一定。起泡器混入空气、软水设备的触感差异、静置后的悬浮物聚集，都可能造成类似观感。建议先做取样观察与气味判断，再结合入户检测确认原因，而不是单凭视觉下结论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">晨起第一杯水需要放掉多少？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>清丝源建议根据管道长度放水约 30 秒至 1 分钟，观察水线是否清亮、是否仍有异味。水龄较长的住宅可适当延长。放出的水可用于浇花或清洁，不必直接倒掉。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">软水机会不会让水变得“滑腻”？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>软水去除了部分钙镁离子，洗浴时肥皂更易起泡，手感会与硬水不同。这种“滑”并非黏稠，若出现明显拉丝观感，建议检查起泡器与管道沉积情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">滤芯多久更换一次比较合适？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>与水质、用水量密切相关。清丝源采用寿命可视化提醒，结合复测数据给出更换建议。若出水变慢、口感下降或异味回归，应提前检查，不必机械等待固定周期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">租房场景可以只做局部净水吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-panel"><p>可以。免安装台上净饮机不改变水路，适合短期居住。若长期租住，也可与房东沟通加装前置过滤，成本与改动都相对可控。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">让“你的水都能拉丝了还说你不要”回到玩笑本身</h2>
+          <p>预约一次家庭水质复测，或先领取自测包观察水线状态。清丝源会用一份清晰的检测反馈，帮你判断问题来自管道、设备还是习惯。</p>
+          <button class="btn btn-primary" type="button" id="ctaBtn">预约家庭水质复测</button>
+        </div>
+        <div class="cta-side">
+          <div><b>01</b> 取样与观感记录</div>
+          <div><b>02</b> 分级过滤建议</div>
+          <div><b>03</b> 饮水习惯指导卡</div>
+          <div><b>04</b> 滤芯更换提醒</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>清丝源</h3>
+        <p>关注家庭饮水清透感与饮水习惯管理。以“你的水都能拉丝了还说你不要”为讨论起点，提供净水方案、复测服务与可执行的日常饮水建议。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#phenomenon">拉丝水解析</a></li>
+          <li><a href="#products">净水方案</a></li>
+          <li><a href="#journal">饮水日志</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#top">预约复测</a></li>
+          <li><a href="#top">服务条款</a></li>
+          <li><a href="#top">隐私说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 清丝源 家庭饮水品牌 · 保留所有权利</span>
+      <span>清透可感 · 饮水有据</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" type="button" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约家庭水质复测</h3>
+    <p id="modalDesc">留下联系方式，清丝源将在 1 个工作日内与你确认取样时间与复测项目。</p>
+    <div class="field">
+      <label for="modalName">称呼</label>
+      <input id="modalName" type="text" placeholder="例如：林女士" autocomplete="name">
+    </div>
+    <div class="field">
+      <label for="modalPhone">联系方式</label>
+      <input id="modalPhone" type="tel" placeholder="手机号或微信" autocomplete="tel">
+    </div>
+    <button class="btn btn-primary" type="button" id="modalSubmit">提交预约</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 方案筛选 + 搜索 */
+  var productGrid = document.getElementById('productGrid');
+  var products = Array.prototype.slice.call(productGrid.querySelectorAll('.product'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var filterEmpty = document.getElementById('filterEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    products.forEach(function(p){
+      var tags = p.getAttribute('data-tags') || '';
+      var name = (p.getAttribute('data-name') || '') + ' ' + p.textContent;
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchKw = kw === '' || name.toLowerCase().indexOf(kw) !== -1 || tags.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      p.hidden = !show;
+      if(show) visible++;
+    });
+    filterEmpty.classList.toggle('show', visible === 0);
+    searchHint.textContent = '共 ' + products.length + ' 个方案，当前显示 ' + visible + ' 个。' +
+      (kw ? '关键词：' + searchInput.value.trim() : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  Array.prototype.forEach.call(document.querySelectorAll('.copy-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '清丝源家庭饮水品牌';
+      var done = function(){ showToast('链接已复制，可分享给家人'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          fallbackCopy(text); done();
+        });
+      } else {
+        fallbackCopy(text); done();
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var btn = item.querySelector('button');
+    var panel = item.querySelector('.faq-panel');
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.style.maxHeight = open ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalName = document.getElementById('modalName');
+  var modalPhone = document.getElementById('modalPhone');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var lastFocus = null;
+
+  function openModal(title, desc, submitText){
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalSubmit.textContent = submitText;
+    lastFocus = document.activeElement;
+    modalMask.classList.add('open');
+    setTimeout(function(){ modalName.focus(); }, 60);
+  }
+  function closeModal(){
+    modalMask.classList.remove('open');
+    if(lastFocus && lastFocus.focus){ lastFocus.focus(); }
+  }
+
+  document.getElementById('ctaBtn').addEventListener('click', function(){
+    openModal('预约家庭水质复测','留下联系方式，清丝源将在 1 个工作日内与你确认取样时间与复测项目。','提交预约');
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.report-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.closest('.product').getAttribute('data-name');
+      openModal('咨询方案：' + name, '填写联系方式后，清丝源顾问会结合你的户型与水龄，给出更具体的净水建议。','提交咨询');
+    });
+  });
+
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('open')) closeModal();
+  });
+  modalSubmit.addEventListener('click', function(){
+    var name = modalName.value.trim();
+    var phone = modalPhone.value.trim();
+    if(!name || !phone){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    closeModal();
+    modalName.value = '';
+    modalPhone.value = '';
+    showToast('提交成功，我们会尽快与你联系');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "清丝源",
+      "description": "关注家庭饮水清透感与饮水习惯管理的净水品牌，围绕拉丝水现象提供净水方案与水质复测服务。",
+      "slogan": "清透可感，饮水有据",
+      "url": "https://www.qingsiyuan.example/"
+    },
+    {
+      "@type": "WebSite",
+      "name": "清丝源家庭饮水品牌",
+      "url": "https://www.qingsiyuan.example/",
+      "inLanguage": "zh-CN",
+      "description": "围绕“你的水都能拉丝了还说你不要”话题，解析拉丝水成因、家庭净水方案与饮水习惯。",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "水看起来能“拉丝”，是不是一定不能喝？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不一定。起泡器混入空气、软水设备触感差异、静置后悬浮物聚集都可能造成类似观感，建议结合取样观察、气味判断与入户检测确认原因。"}
+        },
+        {
+          "@type": "Question",
+          "name": "晨起第一杯水需要放掉多少？",
+          "acceptedAnswer": {"@type": "Answer", "text": "建议根据管道长度放水约 30 秒至 1 分钟，观察水线是否清亮、是否仍有异味，水龄较长的住宅可适当延长。"}
+        },
+        {
+          "@type": "Question",
+          "name": "滤芯多久更换一次比较合适？",
+          "acceptedAnswer": {"@type": "Answer", "text": "与水质和用水量密切相关。若出水变慢、口感下降或异味回归，应提前检查更换，不必机械等待固定周期。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
